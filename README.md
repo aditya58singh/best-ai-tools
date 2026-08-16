@@ -370,6 +370,7 @@ Covers AI video, editing, audio, voice cloning, translation/subtitles, platforms
 | VEED.IO | Online video editing, automatic subtitles | Free version with watermark | Low | Social media content creator | [Visit](https://www.veed.io/) |
 | InVideo | Script to video, massive templates | Free version with watermark | Low | Marketer, YouTube Creator | [Visit](https://invideo.io/) |
 | Pictory AI | Long video to short video summary | Free trial | Low | Content repurposing, marketers | [Visit](https://pictory.ai/) |
+| videos.social | Turn blogs, PDFs, and prompts into editable faceless videos | 1 free render | Low | Content marketers, bloggers | [Visit](https://videos.social/?utm_source=aditya58singh-best-ai-tools&utm_medium=directory&utm_campaign=listing-wave-d) |
 | Vmaker AI | Browser AI Video Editor | Basic free | Low | Remote team, instructional content creator | [Visit](https://www.vmaker.com/) |
 | Diffusion Studio Pro | Local-first AI video editing, generative AI | free | Medium | Developer, AI enthusiast | [Visit](https://diffusion.studio/) |
 | AI Video Shortener | Automatically cut long videos into short video clips | free | Low | Podcast, interview content creator | [Visit](https://sider.ai/) |
