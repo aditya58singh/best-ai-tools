@@ -115,6 +115,7 @@ Covers general writing, marketing copy, academic papers, fiction, rewriting, off
 | secret tower writing cat | Correction, polishing, translation, rewriting, style conversion (formal/colloquial) | 8,000 words corrected and 2,000 words translated every day | Low | Editors, students, copywriting optimization | [Visit](https://xiezuocat.com/) |
 | QuillBot | Rewrite, polish, replace synonyms, adjust sentence structure, and refine content | Free version with limited features | Low | Students, English writing, paper optimization | [Visit](https://quillbot.com/) |
 | Grammarly | English grammar correction, polishing, style optimization, academic writing advice | Free version basic functions | Low | English writing, international students, foreign trade | [Visit](https://www.grammarly.com/) |
+| ResumeAI | Free ATS checker and AI resume builder; State of ATS 2026 dataset | 3/day anonymous, 10/day free account | Low | Job seekers, ATS optimization | [Visit](https://withresumeai.com/) |
 | Jenni AI | Research-focused writing assistant with citation management | Free trial | Medium | Academic researcher, paper writer | [Visit](https://jenni.ai/) |
 | PaperPass | Paper plagiarism checking, weight reduction, polishing, references | 2 free plagiarism checks per day | Low | Undergraduate, Master and PhD, Academic Writing | [Visit](https://www.paperpass.com/) |
 | PaperYY | Paper writing, weight reduction, typesetting, plagiarism checking | Basic free, duplicate check discount | Low | Students, academic paper creation | [Visit](https://www.paperyy.com/) |
