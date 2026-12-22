@@ -136,6 +136,7 @@ Covers general writing, marketing copy, academic papers, fiction, rewriting, off
 | Sudowrite | Professional novel creation assistant, a scene-based "draft" process that integrates story Bible, characters and worldview elements | Free trial | Medium | Novel author, creative writer | [Visit](https://www.sudowrite.com/) |
 | NovelAI | AI-assisted story creation, interactive narrative, AI animation image generation | Limited free | Medium | Internet writer, novel creator | [Visit](https://novelai.net/) |
 | Novelcrafter | AI writing assistant designed specifically for novels | Free trial | Medium | novel creator | [Visit](https://novelcrafter.com/) |
+| Quarry | Compare scenes with linked story notes through an external AI assistant using MCP | Free basic version | Medium | Novelists checking continuity across chapters | [Visit](https://thestoryshack.com/writer/ai-assisted-writing/) |
 | Caiyun Xiaomeng | Novels, stories, continuations, creative writing, plot trees automatically generate multi-line plots| Free words per day | Low | Internet writer, novel creator | [Visit](https://if.caiyunai.com/) |
 | Dengguo writing | Novel, script, outline, character, plot creation | Basic free | Medium | Internet writer, screenwriter | [Visit](https://www.dengguo.com/) |
 | Drama is easy to write | Script, storyboards, lines, scenes, character management | Basic free | Medium | Screenwriter, director, film and television creation | [Visit](https://www.juyixie.com/) |
