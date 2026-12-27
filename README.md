@@ -357,6 +357,7 @@ Covers AI video, editing, audio, voice cloning, translation/subtitles, platforms
 | waoowaoo | A short drama/comic video production tool based on AI technology that supports automatically generating storyboards, characters, and scenes from novel text and producing a complete video. | Partially free | Medium | Creator of AI short dramas and comics | [Visit](https://github.com/saturndec/waoowaoo) |
 | huobao-drama | One-stop short play generation platform based on AI "Generate a complete short play in one sentence, fully automated from script to finished film" | Currently open source and free | Medium | Producer of ai short dramas and comics | [Visit](https://github.com/chatfire-AI/huobao-drama) |
 | Vision-Agents | Built for real-time video AI, low latency | Developers can earn 333,000 engagement minutes per month and earn additional points through the Maker program | Medium | Live blogger | [Visit](https://github.com/GetStream/Vision-Agents) |
+| LobbyClip | Two-photo Hotel Lobby-style duo videos; 1–15-second 480p/720p MP4 | One lifetime 3s 480p trial for eligible Google accounts during daily trial hours, capacity permitting; paid videos otherwise | Browser upload workflow; not independently usability-rated | Personal social clips with friends, couples or pets | [Visit](https://www.lobbyclip.com/) |
 
 ### **Video Editing & Production** 
 | Tool Name | Core Features | Free Tier | Ease of Use | Best For | Official Link |
