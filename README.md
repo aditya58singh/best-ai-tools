@@ -1179,6 +1179,7 @@ Covers international directories, China-focused directories, vertical nav, model
 | Tool Name | Core Features | Free Tier | Ease of Use | Best For | Official Link |
 |---|---|---|---|---|---|
 | There‘s An AI For That (TAAFT) | One of the world's largest AI tool catalogs, including approximately 12,800 tools, supporting feature comparison and price analysis, community-driven | free | Low | Content creators, marketers, ordinary users | [Visit](https://theresanaiforthat.com/) |
+| Altworthy | Find AI tools by task and compare who owns them, what they cost and which licenses they use | Free | Low | People looking to switch away from Big Tech apps | [Visit](https://altworthy.com/is-there-an-ai-for) |
 | Futurepedia / Future Tools | Contains 3,000+ AI tools, classified by text, image, video, productivity, etc., providing practical teaching and case analysis | free | Low | Tool exploration, quick user introduction | [Visit](https://www.futurepedia.io/) |
 | FutureTools.io | The international version of "AI Tool Search Engine" includes about 12,800 tools, updates new online tools daily, and supports intelligent semantic search. | free | Low | English users, content creators, marketers | [Visit](https://www.futuretools.io/) |
 | Product Hunt | Global new product release community, the launch site for new AI tool products, community voting and comment mechanism, suitable for discovering cutting-edge tools | free | Low | Early adopters, technology enthusiasts | [Visit](https://www.producthunt.com/) |
